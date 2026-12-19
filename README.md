@@ -1,93 +1,121 @@
 
 # Aarya Dharmadhikari
 
-### AI/ML Engineer | Data Science | Full-Stack Development
+**Full Stack Developer**
 
-I build intelligent, data-driven applications that solve real-world problems. My work spans machine learning, NLP, financial intelligence, data analytics, and full-stack engineering — from designing data pipelines and building ML models to developing production-ready APIs and interactive applications.
+I enjoy building technology that solves real-world problems — from full-stack applications and backend systems to machine learning models and AI-powered platforms. I have hands-on experience developing and integrating APIs, working with databases, building intelligent applications, and taking projects from an idea to a working product.
 
-Currently pursuing a B.E. in Information Technology at Modern College of Engineering, Pune, with a focus on applied machine learning, data science, and scalable software systems.
+Currently exploring the intersection of software engineering, data science, and applied AI.
 
-- **Education:** B.E. Information Technology (2024–2027)
+---
+
+## About Me
+
+- 🎓 B.E. Information Technology, Modern College of Engineering, Pune (2024–2027)
 - **CGPA:** 8.35/10
-- **Experience:** Full Stack Developer Intern at **In2peta**
-- **Achievement:** Finalist — Udyamotsav (AICTE & Ministry of Education), selected from 10,000+ startup entries
-- **Achievement:** Top 10 — Smart India Hackathon 2024 Internal Round (DRDO Web Simulation)
+- 💼 **9-month Full Stack Developer Internship** at In2peta, Hyderabad
+- 🏆 **Finalist — Udyamotsav**, AICTE & Ministry of Education, selected from 10,000+ startup entries
+- **Top 10 — Smart India Hackathon 2024 Internal Round**, DRDO Web Simulation
+- Interested in Software Engineering, Data Analytics, Machine Learning, and AI-driven products.
+
+---
+
+## Experience
+
+### Full Stack Developer Intern | In2peta
+**Hyderabad | 9 Months**
+
+Worked on developing and improving real-world web applications, contributing across frontend, backend, API integration, and database-related workflows.
+
+- Developed and enhanced frontend features using React and related technologies.
+- Worked on backend functionality, REST API integration, and application workflows.
+- Integrated third-party services and AI-powered features into web applications.
+- Contributed to database management, authentication, and payment-related workflows.
+- Collaborated on debugging, feature improvements, and delivering functional product features.
 
 ---
 
 ## Technical Skills
 
-**Programming:** Python · C++ · JavaScript · TypeScript · SQL
+**Programming Languages**  
+Python · C++ · JavaScript · TypeScript · SQL
 
-**Data Science & Analytics:** Pandas · NumPy · Matplotlib · Seaborn · Power BI · Exploratory Data Analysis · Feature Engineering
+**AI / Machine Learning**  
+Scikit-learn · NLP · LangChain · LLM Integration · Feature Engineering
 
-**Machine Learning & AI:** Scikit-learn · NLP · Classification · Regression · LangChain · LLM Integration · RAG
+**Data Analytics**  
+Pandas · NumPy · Matplotlib · Seaborn · Power BI · Exploratory Data Analysis
 
-**Backend & Databases:** FastAPI · Streamlit · REST APIs · PostgreSQL · SQLite · SQLAlchemy · MongoDB
+**Backend & Databases**  
+FastAPI · Node.js · Streamlit · REST APIs · PostgreSQL · SQLite · SQLAlchemy · MongoDB
 
-**Frontend:** React · Vite · HTML · CSS · Tailwind CSS
+**Frontend Development**  
+React · Vite · HTML · CSS · Tailwind CSS
 
-**Tools & Cloud:** Git · GitHub · Docker · AWS · Postman
+**Tools & Cloud**  
+Git · GitHub · Docker · AWS · Postman
 
 ---
 
 ## Featured Projects
 
-### 1. Artha — AI-Powered Financial Co-pilot
-An India-first financial intelligence platform designed to help users understand their finances and make informed financial decisions.
+### Artha — AI-Powered Financial Co-pilot
+An AI-powered financial intelligence platform designed to help users understand their financial position and make informed decisions.
 
-- Financial Context Engine for contextual financial insights.
-- AI co-pilot with retrieval-augmented generation (RAG) over trusted financial sources.
-- Salary analysis, financial health checks, goal tracking, and second opinions.
-- Asynchronous transaction processing pipeline.
+- Financial insights and contextual analysis.
+- AI-powered financial assistance using LLMs and retrieval-based context.
+- Financial health checks and goal-oriented features.
+- Backend workflows and asynchronous processing.
 
-**Tech:** Python · FastAPI · PostgreSQL · Redis · Celery · React · Vite · Gemini
+**Tech Stack:** React · Vite · Python · FastAPI · PostgreSQL · Redis · Celery · Gemini
 
 [Live Demo](https://artha-seven-wheat.vercel.app/) · [GitHub](https://github.com/aarya0044/artha)
 
-### 2. Circular OS — AI-Powered E-Waste Circularity Platform
-A platform focused on making electronic waste management more intelligent through device assessment, lifecycle tracking, and circular-economy recommendations.
+### Circular OS
+A project exploring circular-economy solutions through technology, with a focus on building a practical digital platform.
 
-- Rule-based device assessment to recommend reuse, repair, refurbishment, repurposing, or recycling.
-- QR-based Digital Product Passports.
-- Device lifecycle tracking and analytics dashboard.
-- System architecture, API design, and database modelling.
+**Tech Stack:** Add your project's confirmed technology stack here.
 
-**Tech:** React 19 · TypeScript · Python · FastAPI · SQLAlchemy · Tailwind CSS
+### Financial Fraud Detection
+A machine learning project focused on identifying potentially fraudulent transactions using a dataset of 6.3M+ transactions.
 
-### 3. Financial Fraud Detection
-A machine learning pipeline built to identify potentially fraudulent financial transactions.
+- Data preprocessing and feature engineering.
+- Implemented Logistic Regression and Random Forest.
+- Applied machine learning techniques to transaction data.
 
-- Worked with a dataset containing 6.3M+ transactions.
-- Implemented Logistic Regression and Random Forest models.
-- Applied data preprocessing and feature engineering.
-- Explored classification-based fraud detection.
-
-**Tech:** Python · Pandas · Scikit-learn · NumPy
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn
 
 [GitHub](https://github.com/aarya0044/Fraud_Detection)
 
-### 4. Moodify — Emotion-Based Music Recommendation
-An NLP-based application that identifies emotions from text and generates music recommendations.
+### Moodify — Emotion-Based Music Recommendation
+An NLP-based application that detects emotions from text and recommends music accordingly.
 
 - Text-based emotion detection.
 - Emotion-driven recommendation logic.
-- FastAPI backend and interactive frontend.
+- REST API-based backend using FastAPI.
 
-**Tech:** Python · FastAPI · SQLite · NLP · JavaScript
+**Tech Stack:** Python · FastAPI · SQLite · NLP · JavaScript
 
 [GitHub](https://github.com/aarya0044/emotion-music-recommender)
 
-### 5. AI Chatbot with Persistent Memory
+### AI Chatbot with Persistent Memory
 A conversational AI application designed to retain relevant information across multiple sessions.
 
 - LLM-powered conversational interface.
 - Persistent conversation storage using SQLite.
-- LangChain integration and Groq-powered responses.
+- LangChain and Groq integration.
 
-**Tech:** Python · LangChain · Streamlit · SQLite · Groq
+**Tech Stack:** Python · LangChain · Streamlit · SQLite · Groq
 
 [GitHub](https://github.com/aarya0044/chatbot)
+
+---
+
+## Achievements
+
+- **Udyamotsav Finalist** — AICTE & Ministry of Education; selected from 10,000+ startup entries.
+- **Top 10 — Smart India Hackathon 2024 Internal Round** — DRDO Web Simulation.
+- Participated in technical events, hackathons, and project-based innovation initiatives.
 
 ---
 
@@ -99,16 +127,6 @@ A conversational AI application designed to retain relevant information across m
 
 ---
 
-## Currently Exploring
-
-- Advanced SQL and analytical problem-solving
-- Machine Learning and model evaluation
-- Data visualization and business intelligence
-- LLM applications, RAG, and AI agents
-- Scalable backend systems and cloud technologies
-
----
-
-## Let's Connect
+## Connect With Me
 
 [Portfolio](https://aarya0044.github.io/aarya-portfolio/) · [LinkedIn](https://www.linkedin.com/in/aarya-dharmadhikari-b282b027a/) · [GitHub](https://github.com/aarya0044) · [Email](mailto:aaryadharmadhikari9850@gmail.com)

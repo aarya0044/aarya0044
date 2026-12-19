@@ -1,35 +1,93 @@
+
 # Aarya Dharmadhikari
 
-**Information Technology Undergraduate · Modern College of Engineering, Pune**
+### AI/ML Engineer | Data Science | Full-Stack Development
+
+I build intelligent, data-driven applications that solve real-world problems. My work spans machine learning, NLP, financial intelligence, data analytics, and full-stack engineering — from designing data pipelines and building ML models to developing production-ready APIs and interactive applications.
+
+Currently pursuing a B.E. in Information Technology at Modern College of Engineering, Pune, with a focus on applied machine learning, data science, and scalable software systems.
+
+- **Education:** B.E. Information Technology (2024–2027)
+- **CGPA:** 8.35/10
+- **Experience:** Full Stack Developer Intern at **In2peta**
+- **Achievement:** Finalist — Udyamotsav (AICTE & Ministry of Education), selected from 10,000+ startup entries
+- **Achievement:** Top 10 — Smart India Hackathon 2024 Internal Round (DRDO Web Simulation)
 
 ---
 
-I build across the full stack — from ML pipelines and NLP systems to production APIs and web applications. Currently focused on applied machine learning and data science, with hands-on experience shipping real-world systems.
+## Technical Skills
 
-- 🎓 B.E. Information Technology, 2024–2027 · CGPA 8.35/10
-- 💼 Full Stack Developer Intern @ **in2peta** (Hyderabad)
-- 🏆 Finalist — Udyamotsav (AICTE & MoE), selected from 10,000+ startup entries
-- 🥇 Top 10 — Smart India Hackathon 2024(internal round) (DRDO Web Simulation)
+**Programming:** Python · C++ · JavaScript · TypeScript · SQL
 
----
+**Data Science & Analytics:** Pandas · NumPy · Matplotlib · Seaborn · Power BI · Exploratory Data Analysis · Feature Engineering
 
-## Tech Stack
+**Machine Learning & AI:** Scikit-learn · NLP · Classification · Regression · LangChain · LLM Integration · RAG
 
-**ML & AI** · Python · Scikit-learn · NLP · LangChain · Feature Engineering  
-**Backend** · FastAPI · Streamlit · SQLite · SQLAlchemy · AWS  
-**Frontend** · React · JavaScript · HTML · CSS  
-**Data** · Pandas · NumPy · Matplotlib · Seaborn · Power BI  
-**Tools** · Git · GitHub · Docker
+**Backend & Databases:** FastAPI · Streamlit · REST APIs · PostgreSQL · SQLite · SQLAlchemy · MongoDB
+
+**Frontend:** React · Vite · HTML · CSS · Tailwind CSS
+
+**Tools & Cloud:** Git · GitHub · Docker · AWS · Postman
 
 ---
 
 ## Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [Moodify](https://github.com/aarya0044/emotion-music-recommender) | NLP system that detects emotions and recommends music in real time | Python, FastAPI, SQLite, NLP |
-| [Financial Fraud Detection](https://github.com/aarya0044/Fraud_Detection) | ML pipeline on 6.3M+ transactions with Logistic Regression & Random Forest | Python, Scikit-learn, Pandas |
-| [AI Chatbot with Persistent Memory](https://github.com/aarya0044/chatbot) | Multi-session conversational AI with long-term memory via SQLite | Python, LangChain, Streamlit, Groq |
+### 1. Artha — AI-Powered Financial Co-pilot
+An India-first financial intelligence platform designed to help users understand their finances and make informed financial decisions.
+
+- Financial Context Engine for contextual financial insights.
+- AI co-pilot with retrieval-augmented generation (RAG) over trusted financial sources.
+- Salary analysis, financial health checks, goal tracking, and second opinions.
+- Asynchronous transaction processing pipeline.
+
+**Tech:** Python · FastAPI · PostgreSQL · Redis · Celery · React · Vite · Gemini
+
+[Live Demo](https://artha-seven-wheat.vercel.app/) · [GitHub](https://github.com/aarya0044/artha)
+
+### 2. Circular OS — AI-Powered E-Waste Circularity Platform
+A platform focused on making electronic waste management more intelligent through device assessment, lifecycle tracking, and circular-economy recommendations.
+
+- Rule-based device assessment to recommend reuse, repair, refurbishment, repurposing, or recycling.
+- QR-based Digital Product Passports.
+- Device lifecycle tracking and analytics dashboard.
+- System architecture, API design, and database modelling.
+
+**Tech:** React 19 · TypeScript · Python · FastAPI · SQLAlchemy · Tailwind CSS
+
+### 3. Financial Fraud Detection
+A machine learning pipeline built to identify potentially fraudulent financial transactions.
+
+- Worked with a dataset containing 6.3M+ transactions.
+- Implemented Logistic Regression and Random Forest models.
+- Applied data preprocessing and feature engineering.
+- Explored classification-based fraud detection.
+
+**Tech:** Python · Pandas · Scikit-learn · NumPy
+
+[GitHub](https://github.com/aarya0044/Fraud_Detection)
+
+### 4. Moodify — Emotion-Based Music Recommendation
+An NLP-based application that identifies emotions from text and generates music recommendations.
+
+- Text-based emotion detection.
+- Emotion-driven recommendation logic.
+- FastAPI backend and interactive frontend.
+
+**Tech:** Python · FastAPI · SQLite · NLP · JavaScript
+
+[GitHub](https://github.com/aarya0044/emotion-music-recommender)
+
+### 5. AI Chatbot with Persistent Memory
+A conversational AI application designed to retain relevant information across multiple sessions.
+
+- LLM-powered conversational interface.
+- Persistent conversation storage using SQLite.
+- LangChain integration and Groq-powered responses.
+
+**Tech:** Python · LangChain · Streamlit · SQLite · Groq
+
+[GitHub](https://github.com/aarya0044/chatbot)
 
 ---
 
@@ -41,6 +99,16 @@ I build across the full stack — from ML pipelines and NLP systems to productio
 
 ---
 
-## Connect
+## Currently Exploring
 
-[Portfolio](https://aarya0044.github.io/aarya-portfolio/) · [LinkedIn](linkedin.com/in/aarya-dharmadhikari-b282b027a) · [Email](mailto:aaryadharmadhikari9850@gmail.com)
+- Advanced SQL and analytical problem-solving
+- Machine Learning and model evaluation
+- Data visualization and business intelligence
+- LLM applications, RAG, and AI agents
+- Scalable backend systems and cloud technologies
+
+---
+
+## Let's Connect
+
+[Portfolio](https://aarya0044.github.io/aarya-portfolio/) · [LinkedIn](https://www.linkedin.com/in/aarya-dharmadhikari-b282b027a/) · [GitHub](https://github.com/aarya0044) · [Email](mailto:aaryadharmadhikari9850@gmail.com)

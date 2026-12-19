@@ -30,21 +30,22 @@ I build across the full stack — from machine learning pipelines and NLP system
 
 **Programming** · Python · C++ · JavaScript · TypeScript · SQL
 
-**ML & AI** · Scikit-learn · NLP · LangChain · LLM Integration · Feature Engineering
+**ML & AI** · Scikit-learn · NLP · LangChain · LLM Integration · Feature Engineering · Computer Vision · YOLOv8
 
 **Data & Analytics** · Pandas · NumPy · Matplotlib · Seaborn · Power BI · Exploratory Data Analysis
 
-**Backend & Databases** · FastAPI · Node.js · Streamlit · REST APIs · PostgreSQL · SQLite · SQLAlchemy · MongoDB
+**Backend & Databases** · FastAPI · Node.js · Uvicorn · REST APIs · PostgreSQL · SQLite · SQLAlchemy · MongoDB
 
 **Frontend** · React · Vite · HTML · CSS · Tailwind CSS
 
-**Tools & Cloud** · Git · GitHub · Docker · AWS · Postman
+**Tools & Cloud** · Git · GitHub · Docker · AWS · Google Colab · Roboflow · Vercel · Render · Postman
 
 ---
 
 ## 🚀 Featured Projects
 
 ### [Artha — AI-Powered Financial Co-pilot](https://github.com/aarya0044/artha)
+
 An AI-powered financial intelligence platform designed to help users understand their financial position and make informed decisions.
 
 - Financial insights and contextual analysis.
@@ -56,21 +57,22 @@ An AI-powered financial intelligence platform designed to help users understand 
 
 [Live Demo](https://artha-seven-wheat.vercel.app/) · [GitHub](https://github.com/aarya0044/artha)
 
-### Circular OS
-An innovative platform exploring circular-economy solutions through technology, with a focus on digital workflows and sustainable resource management.
+### Circular OS — AI-Powered Circular Economy Platform
 
-**Stack:** Add confirmed project technologies here.
+A technology-driven platform combining computer vision and full-stack development to support intelligent identification and categorization.
 
-### [Financial Fraud Detection](https://github.com/aarya0044/Fraud_Detection)
-A machine learning pipeline built to identify potentially fraudulent financial transactions using a dataset of 6.3M+ transactions.
+- Integrated YOLOv8 computer vision model for image-based object detection.
+- Trained the YOLOv8n model using Google Colab with a T4 GPU.
+- Used Roboflow datasets for model training.
+- Served model inference through FastAPI using a dedicated vision service.
+- Built a React and TypeScript frontend with a Python backend.
 
-- Data preprocessing and feature engineering.
-- Implemented Logistic Regression and Random Forest.
-- Applied classification techniques to transaction data.
+**Stack:** React · TypeScript · Vite · Python · FastAPI · Uvicorn · YOLOv8 · Roboflow · SQLite · PostgreSQL
 
-**Stack:** Python · Pandas · NumPy · Scikit-learn
+**Deployment:** Vercel (Frontend) · Render (Backend)
 
 ### [Moodify — Emotion-Based Music Recommendation](https://github.com/aarya0044/emotion-music-recommender)
+
 An NLP-based application that detects emotions from text and recommends music accordingly.
 
 - Text-based emotion detection.
